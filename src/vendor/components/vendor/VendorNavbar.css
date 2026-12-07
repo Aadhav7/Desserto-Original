@@ -1,0 +1,207 @@
+/* Main Navbar */
+
+.vendor-navbar {
+  width: 100%;
+  min-height: 70px;
+  box-sizing: border-box;
+  padding: 12px 4%;
+  background-color: #FFFFFF;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  box-shadow: 0 2px 10px rgba(201, 79, 114, 0.08);
+
+  font-family: "Segoe UI", sans-serif;
+  position: relative;
+  z-index: 100;
+}
+
+/* DESERTO Logo */
+
+.vendor-logo {
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.vendor-logo h2 {
+  color: #C94F72;
+  font-size: 27px;
+  margin: 0;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.vendor-logo p {
+  color: #888888;
+  font-size: 11px;
+  margin: 2px 0 0;
+}
+
+/* Navigation Menu */
+
+.vendor-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+.vendor-link {
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+
+  color: #444444;
+  font-size: 14px;
+  font-family: inherit;
+
+  padding: 10px 0;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: 0.2s ease;
+}
+
+.vendor-link:hover {
+  color: #C94F72;
+}
+
+.vendor-link.active {
+  color: #C94F72;
+  border-bottom: 2px solid #E989A8;
+  font-weight: 600;
+}
+
+/* Right Side Actions */
+
+.vendor-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.vendor-search {
+  width: 145px;
+  padding: 10px 14px;
+
+  border: 1px solid #F8C8D4;
+  border-radius: 25px;
+
+  outline: none;
+  font-size: 13px;
+  font-family: inherit;
+
+  transition: 0.2s ease;
+}
+
+.vendor-search:focus {
+  border-color: #E989A8;
+  box-shadow: 0 0 5px rgba(233, 137, 168, 0.2);
+}
+
+/* Notification */
+
+.notification-btn {
+  background: none;
+  border: none;
+  font-size: 21px;
+  cursor: pointer;
+  padding: 5px;
+}
+
+/* Vendor Profile Avatar */
+
+.vendor-avatar {
+  width: 40px;
+  height: 40px;
+
+  border: none;
+  border-radius: 50%;
+
+  background-color: #FFF0F3;
+  color: #C94F72;
+
+  font-size: 17px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.vendor-avatar:hover {
+  background-color: #F8C8D4;
+  transform: scale(1.05);
+}
+
+/* Laptop Screens */
+
+@media (max-width: 1100px) {
+  .vendor-navbar {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .vendor-menu {
+    order: 3;
+    flex-basis: 100%;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .vendor-actions {
+    margin-left: auto;
+  }
+}
+
+/* Tablet Screens */
+
+@media (max-width: 768px) {
+  .vendor-navbar {
+    padding: 12px 4%;
+    gap: 12px;
+  }
+
+  .vendor-menu {
+    justify-content: flex-start;
+    gap: 16px;
+  }
+
+  .vendor-link {
+    font-size: 13px;
+  }
+
+  .vendor-search {
+    width: 115px;
+  }
+}
+
+/* Mobile Screens */
+
+@media (max-width: 480px) {
+  .vendor-navbar {
+    gap: 12px;
+  }
+
+  .vendor-logo h2 {
+    font-size: 23px;
+  }
+
+  .vendor-menu {
+    gap: 15px;
+  }
+
+  .vendor-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .vendor-search {
+    flex: 1;
+    width: auto;
+  }
+}
